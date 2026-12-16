@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+
+# Données brutes (restent sur Drive)
+*.xlsx
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Éditeur
+.vscode/

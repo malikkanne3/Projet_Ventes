@@ -1,0 +1,28 @@
+.stApp{background:radial-gradient(900px 480px at 85% -10%,rgba(124,108,255,.20),transparent 70%),radial-gradient(700px 420px at 10% 110%,rgba(61,224,232,.09),transparent 70%),#080A1A;font-family:Inter,sans-serif}
+header[data-testid="stHeader"]{background:transparent}
+.block-container{max-width:1180px;padding-top:3.5rem}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif!important;letter-spacing:-.015em}
+h1{font-size:2.4rem!important}
+section[data-testid="stSidebar"]{background:#0C0F27;border-right:1px solid #262B5C}
+[data-testid="stSidebarNav"] a{border-radius:10px;padding:.45rem .6rem}
+[data-testid="stSidebarNav"] a[aria-current="page"]{background:linear-gradient(90deg,rgba(124,108,255,.35),rgba(61,224,232,.08));box-shadow:inset 3px 0 0 #3DE0E8}
+.chapeau{color:#A7ADD6;max-width:62ch;margin:-.4rem 0 1.4rem}
+.hero{border:1px solid #262B5C;border-radius:22px;background:linear-gradient(135deg,#141842,#0C0F27 65%);overflow:hidden;margin-bottom:1.4rem}
+.hero .texte{padding:2.4rem 2.4rem .4rem}
+.hero h1{font-size:clamp(2rem,4.4vw,3.4rem)!important;line-height:1.08;margin:0;padding:0;max-width:17ch}
+.hero p{color:#A7ADD6;max-width:56ch;margin:.9rem 0 0}
+.hero img{display:block;width:100%;height:auto;padding:.6rem 1rem 1rem;box-sizing:border-box}
+.grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.9rem;margin:.4rem 0 1.4rem}
+.kpi{border:1px solid #262B5C;border-radius:16px;background:rgba(17,20,51,.75);padding:1rem 1.2rem}
+.kpi span{color:#A7ADD6;font-size:.85rem}
+.kpi strong{display:block;font:700 1.75rem 'Space Grotesk',sans-serif;margin-top:.25rem}
+.kpi small{color:#3DE0E8}
+.resultat{border-radius:22px;padding:2rem;border:1px solid #7C6CFF;background:linear-gradient(150deg,rgba(124,108,255,.28),rgba(61,224,232,.07));box-shadow:0 0 50px rgba(124,108,255,.22)}
+.resultat strong{display:block;font:700 clamp(2.2rem,4vw,3.3rem) 'Space Grotesk',sans-serif;margin:.3rem 0}
+.resultat p{color:#C4C9EE;margin:0}
+.attente{border-style:dashed;box-shadow:none;border-color:#343A75;background:transparent}
+[data-testid="stForm"]{border:1px solid #262B5C;border-radius:16px;background:rgba(17,20,51,.55);padding:1.3rem}
+[data-testid="stFormSubmitButton"] button{width:100%;border:0;font-weight:600;color:#080A1A;background:linear-gradient(90deg,#8F82FF,#3DE0E8)}
+[data-testid="stFormSubmitButton"] button:hover{filter:brightness(1.12);color:#080A1A}
+[data-testid="stPageLink"] a{border:1px solid #262B5C;border-radius:14px;padding:.8rem 1rem;background:#111433}
+[data-testid="stPageLink"] a:hover{border-color:#3DE0E8}
